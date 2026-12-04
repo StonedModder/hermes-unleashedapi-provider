@@ -1,0 +1,6 @@
+name: unleashedapi
+kind: model-provider
+version: "1.0.0"
+requires_hermes: ">=0.23.6"
+description: UnleashedAPI model provider for Hermes Agent
+author: StonedModder
